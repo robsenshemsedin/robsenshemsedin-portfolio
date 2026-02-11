@@ -100,7 +100,7 @@ Each architecture was implemented separately to understand trade-offs, complexit
 
 This project reflects my curiosity and commitment to understanding Flutter architecture beyond surface-level usage.
 
-🎥 Architecture Demo Video  
+https://github.com/user-attachments/assets/45117cd1-d092-4af5-ac42-e484fdc46249
 
 ### Tech Used
 - Flutter  
