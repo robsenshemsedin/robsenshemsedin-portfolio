@@ -10,12 +10,14 @@ This portfolio highlights selected projects that reflect both practical developm
 
 # ⭐ Star Exams – Production Flutter Application
 
+General Overview Video
 
-General Overview Video   
+https://github.com/user-attachments/assets/4ed8beaa-66e1-4071-8542-05f15d95a898
+
+OTP Verification Flow Video
+
 https://github.com/user-attachments/assets/4f4104ac-fa1e-4e8f-b323-474cdd925cc4
 
-OTP Verification Flow Video  
-https://github.com/user-attachments/assets/4ed8beaa-66e1-4071-8542-05f15d95a898
 Gemini Integration 
 <img width="1242" height="2688" alt="I8JCWRBOa8Ao_1242_2688" src="https://github.com/user-attachments/assets/22da3718-7cba-431a-8be4-4f01e0d1b89c" />
 
